@@ -1,0 +1,13 @@
+[project]
+name = "markov-graph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "digraph>=0.1.4",
+    "graphviz>=0.21",
+    "matplotlib>=3.10.5",
+    "networkx>=3.5",
+    "plotly>=6.3.0",
+]
